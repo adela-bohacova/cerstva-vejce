@@ -1,0 +1,49 @@
+<!-- Modal -->
+    <div class="modal fade" id="WEB" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog">   
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+                <div class="modal-header">
+                    <p class="modal-title h4 icon icon-globe" id="myModalLabel">POTŘEBUJETE WEB?</p>
+                </div>
+                <div class="modal-body">
+                    <p>Potřebujete web? Vytvořím Vám moderní, responzivní a rychlý web na míru. Stačí mi poslat pár základních informací a já se Vám ozvu.</p>
+
+                    <form action="odeslani.php" method="post" class="mt-4">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="name" class="form-label">Vaše jméno *</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">Váš e-mail *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="description" class="form-label">O čem web bude? (účel, typ, zaměření webu) *</label>
+                            <textarea class="form-control" id="description" name="description" rows="3" required></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="style" class="form-label">Odkazy na weby, které se Vám líbí</label>
+                            <textarea class="form-control" id="style" name="style" rows="1"></textarea>
+                        </div>
+
+                        <div class="row">
+                            <div class="col">
+                                <p class="form-text">
+                                Odesláním formuláře souhlasíte se zpracováním Vašich osobních údajů za účelem vyřízení Vaší poptávky. Vaše údaje nebudou předány třetím stranám.
+                                </p>
+                            </div>
+                            <div class="col-sm-auto mt-3">
+                                <button type="submit" class="btn icon icon-envelope submit">Odeslat</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
