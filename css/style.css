@@ -481,6 +481,9 @@ body {
 .footer p {
   margin-bottom: 0;
 }
+.footer a {
+  font-weight: 400;
+}
 
 .container {
   padding-left: 1rem;
