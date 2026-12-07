@@ -7,6 +7,7 @@ body {
 .footer {
     padding: 20px 0;
     background-color: $font-color;
+    font-weight: 600;
     * {
         color: rgba(white,0.6);
     }
@@ -15,6 +16,18 @@ body {
     }
     a {
         font-weight: 400 !important;
+    }
+    .copy {
+        display: block;
+        margin-top: 0.5rem;
+        font-size: rem(14px);
+        opacity: 0.8;
+        a {
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
     }
 }
 

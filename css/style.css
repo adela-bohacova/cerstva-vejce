@@ -474,6 +474,7 @@ body {
 .footer {
   padding: 20px 0;
   background-color: #2f1e16;
+  font-weight: 600;
 }
 .footer * {
   color: rgba(255, 255, 255, 0.6);
@@ -483,6 +484,18 @@ body {
 }
 .footer a {
   font-weight: 400 !important;
+}
+.footer .copy {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+.footer .copy a {
+  text-decoration: none;
+}
+.footer .copy a:hover {
+  text-decoration: underline;
 }
 
 .container {
