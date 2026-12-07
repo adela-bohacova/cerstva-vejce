@@ -167,7 +167,7 @@ img {
   content: "\f06c"; /* fa-leaf */
 }
 .icon-hen::before {
-  background-image: url(../img/hen.svg);
+  background-image: url(../img/hen.png);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: contain;

@@ -1,0 +1,133 @@
+main > .container-custom,
+footer > .container-custom {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin: 0 auto;
+    width: $web-width;
+    max-width: 100%;
+    @media screen and (min-width: 768px) {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+
+// section {
+//     	
+// }
+
+.row {
+    clear: both;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    @media screen and (min-width: 1200px) {
+        margin-left: -$offset;
+        margin-right: -$offset;
+    }
+    & > * {
+        padding: 0 1rem;
+        @media screen and (min-width: 1200px) {
+            padding: 0 $offset;
+        }
+    }
+
+    .col-width-20-percent {
+        width: 20%;
+    }
+
+    &--full-width {
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        width: 100vw;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        .page-text {
+            max-width: 100%;
+            width: 1750px;
+            padding-left: 0;
+            padding-right: 0;
+            margin-left: auto;
+            margin-right: auto;
+            @media screen and (min-width: 544px) {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            @media screen and (min-width: 992px) {
+                padding-left: 2rem;
+                padding-right: 2rem;
+            }
+            @media screen and (min-width: 1400px) {
+                padding-left: 3rem;
+                padding-right: 3rem;
+            }
+        }
+    }
+    &--gap {
+        margin-bottom: 2rem;
+        @media screen and (min-width: 992px) {
+            margin-bottom: 3rem;
+        }
+        @media screen and (min-width: 1400px) {
+            margin-bottom: 5rem;
+        }
+    }
+    &--small-gap {
+        margin-bottom: 2rem;
+        @media screen and (min-width: 992px) {
+            margin-bottom: 2rem;
+        }
+        @media screen and (min-width: 1400px) {
+            margin-bottom: 3rem;
+        }
+    }
+
+    &--introduction {
+        margin: 0 auto rem(15px) auto;
+        font-size: rem(18px);
+        max-width: 900px;
+        text-align: center;
+        @media screen and (min-width: 768px) {
+            font-size: rem(20px);
+        }
+    }
+    &--highlighted {
+        background-color: $hover-color;
+        padding-top: 2rem;
+        padding-bottom: 1.5rem;
+        @media screen and (min-width: 1400px) {
+            padding-top: 3rem;
+            padding-bottom: 2.5rem;
+        }
+    }
+    &--accordeon {
+        padding-top: 2rem;
+        padding-bottom: 2.5rem;
+        @media screen and (min-width: 1400px) {
+            padding-top: 3rem;
+            padding-bottom: 2.5rem;
+        }
+    }
+}
+
+
+.mobile-none {
+    @media screen and (max-width: 767px) {
+        display: none;
+    }
+}
+.desktop-none {
+    @media screen and (min-width: 768px) {
+        display: none;
+    }
+}
+
+// odsazeni u zafixovane hlavicky
+// #anchor-aboutme {
+//     scroll-margin-top: 65px; // výška menu
+//     @media screen and (min-width: 1400px) {
+//         scroll-margin-top: 75px; // výška menu
+//     }
+// }

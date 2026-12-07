@@ -1,0 +1,7 @@
+@mixin transition {
+    transition: all ease 0.2s;
+}
+
+@mixin transition-img {
+    transition: all ease 0.4s;
+}

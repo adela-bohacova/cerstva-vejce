@@ -1,0 +1,228 @@
+
+body {
+    scroll-behavior: smooth;
+    background-color: #e6dace;
+}
+
+.footer {
+    padding: 20px 0;
+    background-color: $font-color;
+    * {
+        color: rgba(white,0.6);
+    }
+    p {
+        margin-bottom: 0;
+    }
+    a {
+        font-weight: 400 !important;
+    }
+}
+
+.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    @media screen and (max-width: 1199px) {
+        max-width: 100%;
+        width: 100%;
+    }
+    @media screen and (min-width: 400px) {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    @media screen and (min-width: 768px) {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+section {
+    margin-bottom: 0;
+}
+
+.row--contact {
+    margin-bottom: 0;
+    position: relative;
+    height: 552px;
+    background-image: url(../img/mapa-mobil.png);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: $heading-color;
+    @media screen and (min-width: 768px) {
+        background-image: url(../img/mapa-desktop.png);
+    }
+    .container {
+        position: absolute;
+        top: 1.5rem;
+        background-color: rgba(white,0.9);
+        width: 100%;
+        left: 5%;
+        max-width: 90%;
+        padding: 1.75rem 1.5rem 1rem;
+        border-radius: 5px;
+        @media screen and (min-width: 768px) {
+            top: 50%;
+            transform: translate(-50%,-50%);
+            left: calc(50% - 170px);
+            width: 350px;
+            padding: 2rem 3rem 1.5rem;
+        }
+        @media screen and (min-width: 1024px) {
+            left: calc(50% - 270px);
+            width: 390px;
+            padding: 3rem 4rem 2.5rem;
+        }
+        h2 {
+            font-size: rem(24px);
+            margin-bottom: 0.75rem;
+            @media screen and (min-width: 768px) {
+                font-size: rem(28px);
+                margin-bottom: 1rem;
+            }
+        }
+        .gap {
+            height: 15px;
+            @media screen and (min-width: 768px) {
+                height: 23px;
+            }
+        }
+        p {
+            font-size: rem(16px);
+            margin-bottom: 0.33rem;
+            @media screen and (min-width: 768px) {
+                margin-bottom: 0.5rem;
+                font-size: rem(17px);
+            }
+            &:before {
+                min-width: 18px;
+            }
+        }
+        a {
+            text-decoration: none;
+            color: $heading-color;
+            font-weight: 700;
+            transform: scale(1);
+            transition: transform 0.3s ease;
+            &:before {
+                min-width: 18px;
+            }
+            &:hover {
+                transform: scale(1.1);
+            }
+        }
+    }
+}
+
+.row--price-list {
+    margin-bottom: 1rem;
+    @media screen and (min-width: 768px) {
+        margin-bottom: 3rem;
+    }
+    @media screen and (min-width: 1200px) {
+        margin-bottom: 4rem;
+    }
+    .container {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .row {
+        align-items: center;
+        & > div:not(:last-child) {
+            @media screen and (max-width: 767px) {
+                margin-bottom: 2rem;
+            }
+        }
+    }
+    table {
+        border-top: 1px solid $border-color;
+        margin-bottom: 2rem;
+        tr {
+            border-bottom: 1px solid $border-color;
+            td {
+                background-color: transparent;
+            }
+        }
+    }
+}
+
+.row--introduction {
+    max-width: 100%;
+    .container {
+        max-width: 960px;
+        font-size: rem(18px);
+        font-weight: 600;
+        @media screen and (min-width: 768px) {
+            font-size: rem(20px);
+            text-align: center;
+        }
+        @media screen and (min-width: 1024px) {
+            font-size: rem(22px);
+        }
+    }
+}
+
+.row--about-me {
+    margin-bottom: 3rem;
+    @media screen and (min-width: 768px) {
+        margin-bottom: 4rem;
+    }
+    .container {
+        max-width: 1000px;
+    }
+    .row {
+        align-items: center;
+        & > div:not(:last-child) {
+            @media screen and (max-width: 767px) {
+                margin-bottom: 2rem;
+            }
+        }
+    }
+}
+
+.row--hero {
+    height: 100vh;
+    background-image: url(../img/slepice2.jpg);
+    background-position: center bottom;
+    background-size: auto 120%;
+    background-repeat: no-repeat;
+    margin-bottom: 3rem;
+    position: relative;
+    @media screen and (min-width: 544px) {
+        background-size: cover;
+        background-position: center center;
+    }
+    @media screen and (min-width: 992px) {
+        margin-bottom: 5rem;
+    }
+    &.subpage {
+        height: 400px;
+        background-position: center 65%;
+    }
+    &::before {
+        position: absolute;
+        content: "";
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(black,transparent);
+        opacity: 0.5;
+    }
+    .container {
+        position: absolute;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        color: white;
+        font-size: rem(24px);
+        text-shadow: 0 0 12px black;
+        @media screen and (min-width: 992px) {
+            font-size: rem(28px);
+        }
+        * {
+            color: white;
+        }
+    }
+}

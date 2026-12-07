@@ -1,0 +1,48 @@
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    left: 0;
+    z-index: 1000;
+    padding-top: 1rem;
+    @media screen and (min-width: 768px) {
+        padding-top: 2rem;
+    }
+    * {
+        color: #e6dace;
+;
+    }
+    & > .container {
+        
+    }
+    .logo {
+        margin-bottom: 1rem;
+        font-family: $font-family-heading;
+        text-transform: uppercase;
+        a {
+            background-color: $font-color;
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-size: rem(17px);
+            letter-spacing: 2px;
+            text-decoration: none !important;
+            @media screen and (min-width: 768px) {
+                font-size: rem(19px);
+                padding: 8px 16px;
+            }
+            &:before {
+                margin-right: 16px;
+            }
+        }
+    }
+    .phone {
+        margin-bottom: 1rem;
+        a {
+            text-decoration: none !important;
+            &:hover {
+                color: white;
+            }
+        }
+    }
+    
+}

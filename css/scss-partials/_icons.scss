@@ -1,0 +1,142 @@
+.icon {
+    &:before {
+      content: "";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        margin-right: rem(6px);
+        text-decoration: none;
+        display: inline-block;
+        font-size: rem(17px);
+    }
+
+    &-cat::before {
+        content: "\f6be"; /* fa-cat */
+    }
+
+    &-paw::before {    
+        content: "\f1b0"; /* fa-paw */
+    }
+
+    &-heart::before {
+        content: "\f004"; /* fa-heart */
+    }
+
+    &-vet::before {
+        content: "\f469"; /* fa-stethoscope */
+    }
+
+    &-food::before {
+      content: "\f5d1"; /* fa-bone */
+    }
+
+    &-toy::before {
+      content: "\f52d"; /* fa-feather-alt */
+    }
+
+    &-home::before {
+      content: "\f015"; /* fa-home */
+    }
+
+    &-news::before {
+      content: "\f1ea"; /* fa-newspaper */
+    }
+
+    &-fish::before {
+      content: "\f578"; /* fa-fish */
+    }
+
+    &-cut::before {
+      content: "\f0c4"; /* fa-cut */
+    }
+
+    &-envelope::before {
+      content: "\f0e0"; /* fa-envelope */
+    }
+
+    &-phone::before {
+      content: "\f095"; /* fa-phone */
+    }
+
+    &-broom::before {
+      content: "\f51a"; /* fa-broom */
+    }
+
+    &-hand-paper::before {
+      content: "\f256"; /* fa-hand-paper */
+    }
+
+    &-book-open::before {
+        content: "\f518"; /* fa-open-book */
+    }
+
+    &-house-couch::before {
+        content: "\f4b8"; /* fa-couch */
+    }
+
+    &-toilet::before {
+      content: "\f7d8"; /* fa-toilet */
+    }
+
+    &-sink::before {
+      content: "\e06d"; /* fa-sink */
+    }
+
+    &-arrow-top::before {
+      content: "\f062"; /* fa-arrow */
+    }
+
+    &-arrow-circle-right::before {
+      content: "\f35a"; /* fa-circle-right */
+    }
+
+    &-globe::before {
+      content: "\f0ac"; /* fa-globe */
+    }
+
+    &-photo::before {
+      content: "\f083"; /* fa-photo */
+    }
+
+    &-links::before {
+      content: "\f0c6"; /* fa-paperclip */
+    }
+
+    &-hand-heart::before {
+      content: "\f4be"; /* fa-hand-holding-heart */
+    }
+
+    &-chalkboard-user::before {
+      content: "\f51c"; /* fa-chalkboard-user */
+    }
+
+    &-egg::before {
+      content: "\f7fb"; /* fa-egg */
+    }
+
+    &-seedling::before {
+      content: "\f4d8"; /* fa-seedling */
+    }
+
+    &-face-smile::before {
+      content: "\f118"; /* fa-wheat-awn */
+    }
+
+    &-user::before {
+      content: "\f007"; /* fa-user */
+    }
+
+    &-leaf::before {
+      content: "\f06c"; /* fa-leaf */
+    }
+
+    &-hen::before {
+      background-image: url(../img/hen.png);
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+
+    &-location::before {
+      content: "\f3c5"; /* fa-location */
+    }
+}

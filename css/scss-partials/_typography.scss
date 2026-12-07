@@ -1,0 +1,134 @@
+// font
+body {
+    font-family: $font-family;
+    font-weight: 500;
+    font-style: normal;
+    color: $font-color;
+    font-size: rem(17px);
+    overflow-x: hidden;
+    line-height: 1.4;
+}
+
+// nadpisy
+h1, h2, h3, h4, h5, h6,
+p.h1, p.h2, p.h3, p.h4, p.h5, p.h6 {
+    font-weight: 700;
+    font-style: normal;
+    color: $heading-color;
+    line-height: 1.2;
+    a {
+        color: inherit;
+    }
+}
+strong {
+    font-weight: 700;
+}
+
+h1, h2,
+p.h1, p.h2 {
+    font-family: $font-family-heading;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+p.h1 {  
+    font-size: rem(44px);
+    margin-bottom: rem(20px);
+    @media screen and (min-width: 768px) {
+        font-size: rem(65px);
+    }
+    @media screen and (min-width: 1400px) {
+        font-size: rem(75px);
+        margin-bottom: rem(30px);
+    }
+}
+h2, p.h2 {
+    font-size: rem(30px);
+    margin-bottom: rem(25px);
+    @media screen and (min-width: 768px) {
+        font-size: rem(34px);
+        margin-bottom: rem(26px);
+    }
+    @media screen and (min-width: 1400px) {
+        font-size: rem(44px);
+        margin-bottom: rem(50px);
+    }
+}
+h3, p.h3 {
+    font-family: $font-family-heading;
+    font-size: rem(20px);
+    margin-bottom: rem(22px);
+    @media screen and (min-width: 768px) {
+        font-size: rem(22px);
+    }
+    @media screen and (min-width: 1400px) {
+        font-size: rem(28px);
+    }
+}
+
+h4, p.h4 {
+    font-size: rem(18px);
+    margin-bottom: rem(15px);
+    margin-top: rem(22px);
+}
+h5, p.h5 {
+    font-size: rem(16px);
+    margin-bottom: rem(15px);
+    font-weight: 400;
+    text-transform: uppercase;
+
+}
+h6, p.h6 {
+    font-size: rem(16px);
+    font-weight: 700;
+    margin-bottom: rem(15px);
+}
+
+// odstavce
+p, ul {
+    margin-bottom: rem(15px);
+}
+
+// odkazy obecne
+a {
+    @include transition;
+    color: $link-color;
+    text-decoration: underline;
+    font-weight: 700;
+    &:hover {
+        text-decoration: none;
+    }
+}
+
+// seznamy
+main ul {
+  list-style: none;
+  padding-left: 2rem;
+
+  li {
+    position: relative;
+    padding-left: rem(20px);
+    margin-bottom: 0.5em;
+
+    &::before {
+      content: "\f1b0"; // unicode fa-paw
+      font-family: "Font Awesome 5 Free"; // nebo "Font Awesome 6 Free"
+      font-weight: 900; // solid
+      position: absolute;
+      left: 0;
+      top: rem(4px);
+      color: $font-color;
+      font-size: rem(13px);
+    }
+  }
+}
